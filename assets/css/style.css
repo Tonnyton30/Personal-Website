@@ -1,0 +1,29 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:cursive;
+    background-color: black;
+}
+h1{
+    text-shadow: 10px -10px 4px  gray;
+}
+
+h1, p, h3{
+    color:white;
+}
+.navigation ul{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    color:white;
+    gap: 2em;
+    list-style: none;
+}
+
+li:hover{
+    border-bottom: 2px solid maroon;
+}
